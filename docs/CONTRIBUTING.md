@@ -6,7 +6,7 @@ Thank you for your interest in contributing to Hostbox! This guide will help you
 
 ### Prerequisites
 
-- **Go 1.25+** with CGO enabled (for SQLite)
+- **Go 1.26.12+** with CGO enabled (for SQLite)
 - **Node.js 20+** and npm
 - **Docker** (for build pipeline)
 - **SQLite 3** development headers

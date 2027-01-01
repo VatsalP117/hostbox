@@ -111,7 +111,7 @@ See [docs/SELF-HOSTING.md](docs/SELF-HOSTING.md) for detailed self-hosting instr
 ## Development
 
 ```bash
-# Prerequisites: Go 1.25+, Node 20+, Docker, SQLite
+# Prerequisites: Go 1.26.12+, Node 20+, Docker, SQLite
 
 # Create local env first
 cp .env.example .env

@@ -8,7 +8,7 @@ COPY web/ ./
 RUN npm run build
 
 # --- Stage 2: Build Go binary ---
-FROM golang:1.25-alpine AS backend
+FROM golang:1.26.12-alpine AS backend
 
 RUN apk add --no-cache gcc musl-dev sqlite-dev
 

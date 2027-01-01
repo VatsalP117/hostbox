@@ -21,9 +21,9 @@ import { Loader2, Save, Users, Box, Clock, Archive } from "lucide-react";
 
 const settingsSchema = z.object({
   registration_enabled: z.boolean(),
-  max_projects: z.coerce.number().min(1),
-  max_concurrent_builds: z.coerce.number().min(1),
-  artifact_retention_days: z.coerce.number().min(1),
+  max_projects: z.coerce.number<number>().min(1),
+  max_concurrent_builds: z.coerce.number<number>().min(1),
+  artifact_retention_days: z.coerce.number<number>().min(1),
 });
 
 type SettingsValues = z.infer<typeof settingsSchema>;
