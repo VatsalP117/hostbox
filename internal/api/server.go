@@ -48,6 +48,11 @@ func NewServer(cfg *config.Config, db *sql.DB, repos *repository.Repositories, l
 
 	e.Validator = &echoValidator{}
 
+	// The API runs behind Caddy on a private network. Echo ignores
+	// X-Forwarded-For unless an extractor is set, which would put every client
+	// in one rate-limit bucket. Only private-network peers are trusted here.
+	e.IPExtractor = echo.ExtractIPFromXFFHeader()
+
 	s := &Server{
 		Echo:      e,
 		Config:    cfg,
